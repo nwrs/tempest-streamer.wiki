@@ -20,7 +20,7 @@ Once Tempest Streamer has started and inserted data into Elasticsearch the follo
 
 Navigate to 'Management' -> 'Saved Objects' -> 'Import'. Browse to the tempest-streamer/elasticsearch directory of the release or code distribution and select 'visualization.json', click 'Yes, overwrite all objects'.
 
-Select the appropriate index pattern for each visualisation as below:
+Select the appropriate index pattern for each visualisation as below then 'Confirm all changes':
 
 ![](https://github.com/nwrs/tempest-streamer/blob/master/docs/images/screenshots/vis-import.jpg)
 
