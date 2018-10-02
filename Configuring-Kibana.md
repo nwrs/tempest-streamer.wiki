@@ -10,7 +10,7 @@ Once Tempest Streamer has started and inserted data into Elasticsearch the follo
 2. Select 'Create Index Pattern':
 ![](https://github.com/nwrs/tempest-streamer/blob/master/docs/images/screenshots/index-patterns.jpg)
 
-3. For each index type the name then 'Next Step', select 'timestamp' then click 'Create index pattern'
+3. For each index enter the name then 'Next Step', select 'timestamp' then click 'Create index pattern'
 
 ![](https://github.com/nwrs/tempest-streamer/blob/master/docs/images/screenshots/create-index.jpg)
 
