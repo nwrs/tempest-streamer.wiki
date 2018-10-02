@@ -16,6 +16,10 @@ Once Tempest Streamer has started and inserted data into Elasticsearch the follo
 
 ![](https://github.com/nwrs/tempest-streamer/blob/master/docs/images/screenshots/index-timestamp.jpg)
 
+As required links can be created as follows:
+
+![](https://github.com/nwrs/tempest-streamer/blob/master/docs/images/screenshots/inf-links.jpg)
+
 # 2. Import Visualisations
 
 Navigate to 'Management' -> 'Saved Objects' -> 'Import'. Browse to the tempest-streamer/elasticsearch directory of the release or code distribution and select 'visualization.json', click 'Yes, overwrite all objects'.
