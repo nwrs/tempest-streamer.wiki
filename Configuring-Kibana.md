@@ -4,7 +4,7 @@ Once Tempest Streamer has started and inserted data into Elasticsearch the follo
 2. Import Visualisations
 3. Import Dashboards
 
-# Create Index Patterns
+# 1. Create Index Patterns
 
 1. Within Kibana navigate to Management -> Index Patterns
 2. Select 'Create Index Pattern':
@@ -16,7 +16,7 @@ Once Tempest Streamer has started and inserted data into Elasticsearch the follo
 
 ![](https://github.com/nwrs/tempest-streamer/blob/master/docs/images/screenshots/index-timestamp.jpg)
 
-# Import Visualisations
+# 2. Import Visualisations
 
 Navigate to 'Management' -> 'Saved Objects' -> 'Import'. Browse to the tempest-streamer/elasticsearch directory of the release or code distribution and select 'visualization.json', click 'Yes, overwrite all objects'.
 
@@ -24,8 +24,10 @@ Select the appropriate index pattern for each visualisation as below then 'Confi
 
 ![](https://github.com/nwrs/tempest-streamer/blob/master/docs/images/screenshots/vis-import.jpg)
 
-# Importing Dashboards
+# 3. Import Dashboards
 
 Navigate to 'Management' -> 'Saved Objects' -> 'Import'. Browse to the tempest-streamer/elasticsearch directory of the release or code distribution and select 'tweet-dashboard.json', click 'Yes, overwrite all objects'.
 
-Repeat above step with 'mapping-dashboard.json'
+Repeat above step with 'mapping-dashboard.json'.
+
+The visualisations and dashboards should now be available for viewing/editing.
