@@ -7,6 +7,25 @@ Once Tempest Streamer has started and inserted data into Elasticsearch the follo
 # Create Index Patterns
 
 1. Within Kibana navigate to Management -> Index Patterns
-2. Select 'Create Index Pattern'
+2. Select 'Create Index Pattern':
+![](https://github.com/nwrs/tempest-streamer/blob/master/docs/images/screenshots/index-patterns.jpg)
+
+3. For each index type the name then 'Next Step', select 'timestamp' then click 'Create index pattern'
+
+![](https://github.com/nwrs/tempest-streamer/blob/master/docs/images/screenshots/create-index.jpg)
+
+![](https://github.com/nwrs/tempest-streamer/blob/master/docs/images/screenshots/index-timestamp.jpg)
+
+# Import Visualisations
+
+Navigate to 'Management' -> 'Saved Objects' -> 'Import'. Browse to the tempest-streamer/elasticsearch directory of the release or code distribution and select 'visualization.json', click 'Yes, overwrite all objects'.
+
+Select the appropriate index pattern for each visualisation as below:
+
+![](https://github.com/nwrs/tempest-streamer/blob/master/docs/images/screenshots/vis-import.jpg)
+
+
+
+
 
 
