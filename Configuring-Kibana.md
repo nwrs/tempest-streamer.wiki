@@ -24,8 +24,8 @@ Select the appropriate index pattern for each visualisation as below then 'Confi
 
 ![](https://github.com/nwrs/tempest-streamer/blob/master/docs/images/screenshots/vis-import.jpg)
 
+# Importing Dashboards
 
+Navigate to 'Management' -> 'Saved Objects' -> 'Import'. Browse to the tempest-streamer/elasticsearch directory of the release or code distribution and select 'tweet-dashboard.json', click 'Yes, overwrite all objects'.
 
-
-
-
+Repeat above step with 'mapping-dashboard.json'
